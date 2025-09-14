@@ -1,0 +1,81 @@
+/* Ekranni to‘liq qoplash */
+html, body {
+  height: 100%;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-start;
+  background-image: url("snake.jpg"); /* O‘zing rasmni shu joyga qo‘yasiz */
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  font-family: sans-serif;
+  color: white;
+}
+
+canvas {
+  background-color: rgba(0, 0, 0, 0.6);
+  border: 2px solid #fff;
+  margin-top: 20px;
+}
+
+#restartBtn {
+  margin-top: 10px;
+  padding: 10px 20px;
+  font-size: 16px;
+  cursor: pointer;
+  background-color: #444;
+  color: #fff;
+  border: none;
+  border-radius: 5px;
+}
+
+#restartBtn:hover {
+  background-color: #666;
+}
+footer {
+  margin-top: 40px;
+  padding: 20px 0;
+  background-color: #111;
+  color: #ddd;
+  text-align: center;
+  font-size: 14px;
+}
+
+footer {
+  margin-top: 40px;
+  padding: 20px;
+  background: linear-gradient(135deg, #0f2027, #203a43, #2c5364);
+  color: #fff;
+  text-align: center;
+  font-size: 14px;
+  border-radius: 10px;
+  box-shadow: 0 0 10px rgba(0,0,0,0.3);
+}
+
+footer p {
+  margin-bottom: 10px;
+}
+
+.social-icons {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+}
+
+.social-icons a img {
+  width: 24px;
+  height: 24px;
+  filter: brightness(0) invert(1); /* oq rangga aylantiradi */
+  transition: transform 0.3s ease, filter 0.3s ease;
+}
+
+.social-icons a:hover img {
+  transform: scale(1.2);
+  filter: brightness(1) saturate(2);
+}
